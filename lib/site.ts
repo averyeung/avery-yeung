@@ -18,5 +18,5 @@ export const WHATSAPP_MESSAGE =
 export const WHATSAPP_URL = `https://wa.me/${SITE.phoneRaw}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`
 
 export function getSiteUrl() {
-  return process.env.NEXT_PUBLIC_SITE_URL ?? "https://avery-yth.com"
+  return process.env.NEXT_PUBLIC_SITE_URL || "https://avery-yth.com"
 }
